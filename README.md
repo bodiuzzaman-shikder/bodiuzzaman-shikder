@@ -18,9 +18,9 @@ Building medium-voltage switchgear, instrument & power transformers, and award-w
 
 ## 👋 About Me
 
-I'm an innovative electrical and mechanical design engineer with hands-on experience across **power systems, robotics, automation and advanced manufacturing**. At **Adex Engineering Ltd.**, I design HT (11–33 kV) and LT switchgear, instrument transformers and power transformers (0.15–28 MVA), combining SOLIDWORKS modelling with MATLAB-based engineering calculation and FEA/CFD validation.
+I'm an innovative electrical and mechanical design engineer with hands-on experience across **power systems, robotics, automation and advanced manufacturing**. At **Adex Engineering Ltd.**, I design HT (11–33 kV) and LT switchgear, instrument transformers, and power transformers (0.15–28 MVA), combining SOLIDWORKS modelling with MATLAB-based engineering calculations and FEA/CFD validation.
 
-I hold **five professional SOLIDWORKS certifications** (including **SOLIDWORKS Champion**) and have represented Bangladesh at international competitions such as the **University Rover Challenge** in Utah, USA. I'm currently seeking **funded graduate research opportunities** at the intersection of **mechatronics, robotics and sustainable energy**.
+I hold **seven professional SOLIDWORKS certifications** (including **SOLIDWORKS Champion**) and have represented Bangladesh at international competitions such as the **University Rover Challenge** in Utah, USA. I'm currently seeking **funded graduate research opportunities** at the intersection of **mechatronics, robotics, and sustainable energy**.
 
 ---
 
@@ -91,6 +91,10 @@ Real, runnable engineering tools and analysis — not just pictures:
 - **CSWP** — Certified SOLIDWORKS Professional
 - **CSWA-E** — Certified SOLIDWORKS Associate (Electrical)
 - **CSWP-S** — Certified SOLIDWORKS Professional (Simulation)
+- **CSWA-AM** — Certified SOLIDWORKS (Additive Manufacturing- 3D Printing)
+- **CSWA-SD** — Certified SOLIDWORKS (Sustainability )
+- **CSWA-Mold** — Certified SOLIDWORKS (Mold Design)
+- **DraftSight Certified** – Dassault Systèmes  
 - **SOLIDWORKS Champion** 🥇 — Champion Certification & Championship kit
 
 ---
